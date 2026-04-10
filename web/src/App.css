@@ -1,0 +1,157 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+/* Tela de login: conteúdo centralizado na página */
+.app--login {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.app--login h1 {
+  margin: 0 0 1.5rem;
+}
+
+.app--login .form {
+  width: 100%;
+  max-width: 360px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.header button {
+  flex-shrink: 0;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Seção com formulário: centralizar o form */
+.section--form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section--form .form {
+  width: 100%;
+  max-width: 360px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 400px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.form-row label {
+  font-size: 0.9rem;
+}
+
+.form-row input {
+  padding: 0.5rem 0.6rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(0, 0, 0, 0.2);
+  color: inherit;
+}
+
+.form-row input:focus {
+  outline: 2px solid #646cff;
+  outline-offset: 1px;
+}
+
+.form button,
+.section > button {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table th {
+  background: rgba(0, 0, 0, 0.2);
+  font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.error {
+  color: #f66;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.success {
+  color: #6f6;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .header {
+    border-bottom-color: rgba(0, 0, 0, 0.15);
+  }
+  .form-row input {
+    border-color: rgba(0, 0, 0, 0.2);
+    background: #fff;
+  }
+  .table th,
+  .table td {
+    border-color: rgba(0, 0, 0, 0.15);
+  }
+  .table th {
+    background: #f0f0f0;
+  }
+  .table tbody tr:nth-child(even) {
+    background: #f9f9f9;
+  }
+  .error {
+    color: #c33;
+  }
+  .success {
+    color: #363;
+  }
+}
